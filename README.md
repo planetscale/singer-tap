@@ -273,3 +273,14 @@ PlanetScale Tap : INFO : [departments shard : -] no new rows found, exiting
 {"type":"STATE","value":{"bookmarks":{"departments":{"shards":{"-":{"cursor":"CgEtEhBpbXBvcnQtb24tc2NhbGVyGoYBTXlTUUw1Ni9lNDIyOTJlOC1lMjhmLTExZWMtOWM1Yi1kNjgwZjVkNjU1YjM6MS03MTcsZTRlMjBmMDYtZTI4Zi0xMWVjLThkMjAtOGU3YWMwOWNiNjRjOjEtNDQsZWJhNzQzYTgtZTI4Zi0xMWVjLTkyMjctNjJhYTcxMWQzM2M2OjEtMzI="}}}}}}
 {"type":"STATE","value":{"bookmarks":{"departments":{"shards":{"-":{"cursor":"CgEtEhBpbXBvcnQtb24tc2NhbGVyGoYBTXlTUUw1Ni9lNDIyOTJlOC1lMjhmLTExZWMtOWM1Yi1kNjgwZjVkNjU1YjM6MS03MTcsZTRlMjBmMDYtZTI4Zi0xMWVjLThkMjAtOGU3YWMwOWNiNjRjOjEtNDQsZWJhNzQzYTgtZTI4Zi0xMWVjLTkyMjctNjJhYTcxMWQzM2M2OjEtMzI="}}}}}}
 ```
+
+## Releasing
+
+From an up-to-date `main`, with [goreleaser](https://goreleaser.com) installed and a
+`GITHUB_TOKEN` that can push tags to this repo and push to `planetscale/homebrew-tap`:
+
+```sh
+git describe --tags --abbrev=0   # find the latest version, e.g. v0.27.0
+git tag v0.28.0 && git push origin v0.28.0
+goreleaser release --clean
+```
