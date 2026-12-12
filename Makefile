@@ -54,7 +54,7 @@ server:
 
 .PHONY: lint
 lint:
-	@go install honnef.co/go/tools/cmd/staticcheck@latest
+	@go install honnef.co/go/tools/cmd/staticcheck@ff63afafc529279f454e02f1d060210bd4263951
 	@$(GOBIN)/staticcheck ./...
 
 .PHONY: lint-fmt
