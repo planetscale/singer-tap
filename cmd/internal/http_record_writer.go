@@ -124,7 +124,7 @@ func (h *httpBatchWriter) printLastPKSynced(batch ImportBatch, stream Stream) {
 	}
 
 	lastRowSynced := batch.Messages[len(batch.Messages)-1]
-	msg := fmt.Sprintf("Last row for table [%v] in the last batch  has primary keys : [ ", stream.TableName)
+	msg := fmt.Sprintf("Last row for table [%v] in the last batch has primary keys : [ ", stream.TableName)
 	for _, keyProp := range stream.KeyProperties {
 		msg += fmt.Sprintf("{ %s : %v } ", keyProp, lastRowSynced.Data[keyProp])
 	}
