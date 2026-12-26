@@ -60,7 +60,7 @@ func main() {
 	logger := internal.NewLogger("PlanetScale Tap", os.Stdout, os.Stderr)
 	if commitMode {
 		if len(apiToken) == 0 {
-			fmt.Println("Commit mode requires an apiToken, please provide a valid apiToken with the --api-token flag")
+			fmt.Println("Commit mode requires an apiToken, please provide a valid apiToken with the --singer-api-token flag")
 			os.Exit(1)
 		}
 
